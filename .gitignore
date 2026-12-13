@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets & large model artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.html
+
+# Local animations & media artifacts
+node_modules/
+out/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
